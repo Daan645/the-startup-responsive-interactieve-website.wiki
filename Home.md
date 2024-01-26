@@ -1,1 +1,1 @@
-Welcome to the the-startup-responsive-interactieve-website wiki!
+Welkom hier kun je alles lezen over mijn opdracht bij Informaat.
